@@ -1,7 +1,7 @@
 /**
  * OWASP GoatDroid Project
  * 
- * This file is part of the Open Web Application Security Project (OWASP)
+ * This file is part of the Open Worldwide Application Security Project (OWASP)
  * GoatDroid project. For details, please see
  * https://www.owasp.org/index.php/Projects/OWASP_GoatDroid_Project
  *
